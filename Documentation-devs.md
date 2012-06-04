@@ -1,3 +1,5 @@
+![libretro logo](http://i.imgur.com/xlGNy.png)
+
 # Documentation for developers
 
 ## Documentation on libretro
