@@ -7,3 +7,15 @@
 A 6-page document has been written targeted at developers who would like to make their own libretro port.
 
 <strong>Link:</strong> <a href="http://themaister.no-ip.org/downloads/libretro.pdf">Libretro - Implementing the core</a>
+
+## Documentation on writing shaders
+
+This tutorial teaches you how to write fragment/vertex shaders for use with RetroArch. It also goes into 'Game-Aware Shading', a unique RetroArch feature. No real prior knowledge is required of the reader.
+
+<strong>Link:</strong> <a href="http://themaister.no-ip.org/downloads/shader.pdf">Documentation for developers</a>
+
+## API Reference
+
+API reference documentation for now is limited to the header files themselves.
+
+<strong>Libretro API:</strong> <a href="https://raw.github.com/Themaister/RetroArch/master/libretro.h">https://raw.github.com/Themaister/RetroArch/master/libretro.h</a>
