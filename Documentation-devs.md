@@ -19,3 +19,5 @@ This tutorial teaches you how to write fragment/vertex shaders for use with Retr
 API reference documentation for now is limited to the header files themselves.
 
 <strong>Libretro API:</strong> <a href="https://raw.github.com/Themaister/RetroArch/master/libretro.h">https://raw.github.com/Themaister/RetroArch/master/libretro.h</a>
+
+<strong>Shader spec (Cg/HLSL):</strong> <a href="https://github.com/Themaister/Emulator-Shader-Pack/blob/master/Cg/README">https://github.com/Themaister/Emulator-Shader-Pack/blob/master/Cg/README</a>
