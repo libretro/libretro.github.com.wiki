@@ -54,7 +54,7 @@
 
 <strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
 
-<strong>RetroConsole Level:</strong> TBD
+<strong>RetroConsole Level:</strong> 0
 
 <strong>Github:</strong> <a href="https://github.com/libretro/fceu-next">https://github.com/libretro/fceu-next</a>
 
@@ -68,7 +68,7 @@
 
 <strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
 
-<strong>RetroConsole Level:</strong> TBD
+<strong>RetroConsole Level:</strong> 0
 
 <strong>Github:</strong> <a href="https://github.com/libretro/gambatte-libretro">https://github.com/libretro/gambatte-libretro</a>
 
@@ -82,7 +82,7 @@
 
 <strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
 
-<strong>RetroConsole Level:</strong> TBD
+<strong>RetroConsole Level:</strong> 1
 
 <strong>Github:</strong> <a href="https://github.com/libretro/genesis-next.git">https://github.com/libretro/genesis-next.git</a>
 
@@ -111,7 +111,7 @@
 
 <strong>Compatible with:</strong> RetroArch PC
 
-<strong>RetroConsole Level:</strong> 3
+<strong>RetroConsole Level:</strong> 4
 
 <strong>Github:</strong> <a href="https://github.com/libretro/mednafen-psx-libretro">https://github.com/libretro/mednafen-psx-libretro</a>
 
@@ -168,7 +168,7 @@
 
 <strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
 
-<strong>RetroConsole Level:</strong> TBD
+<strong>RetroConsole Level:</strong> 1
 
 <strong>Github:</strong> <a href="https://github.com/libretro/snes9x-next">https://github.com/libretro/snes9x-next</a>
 
