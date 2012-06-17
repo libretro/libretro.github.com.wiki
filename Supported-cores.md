@@ -98,7 +98,7 @@
 
 <strong>RetroConsole Level:</strong> 0
 
-<strong>Github:</strong> <a href="https://github.com/ToadKing/imame4all-libretro">https://github.com/ToadKing/imame4all-libretro</a>
+<strong>Github:</strong> <a href="https://github.com/libretro/imame4all-libretro">https://github.com/libretro/imame4all-libretro</a>
 
 
 ## Mednafen PSX
