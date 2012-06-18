@@ -94,7 +94,7 @@
 
 <strong>Original author(s):</strong> Nicola Salmoria, Various
 
-<strong>Compatible with:</strong> RetroArch Pi
+<strong>Compatible with:</strong> RetroArch PC, RetroArch PS3, RetroArch Pi
 
 <strong>RetroConsole Level:</strong> 0
 
