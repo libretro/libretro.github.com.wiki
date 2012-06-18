@@ -153,7 +153,7 @@
 
 <strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
 
-<strong>RetroConsole Level:</strong> TBD
+<strong>RetroConsole Level:</strong> 0
 
 <strong>Github:</strong> <a href="https://github.com/libretro/libretro-prboom">https://github.com/libretro/libretro-prboom</a>
 
