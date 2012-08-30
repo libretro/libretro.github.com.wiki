@@ -38,7 +38,7 @@
 
 <strong>Original author(s):</strong> Various
 
-<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
+<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC, RetroArch Wii
 
 <strong>RetroConsole Level:</strong> TBD
 
