@@ -66,7 +66,7 @@
 
 <strong>Original author(s):</strong> Sinamas
 
-<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
+<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC, RetroArch Wii
 
 <strong>RetroConsole Level:</strong> 0
 
@@ -80,7 +80,7 @@
 
 <strong>Original author(s):</strong> Charles McDonald, Ekeeke
 
-<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
+<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC, RetroArch Wii
 
 <strong>RetroConsole Level:</strong> 1
 
@@ -151,7 +151,7 @@
 
 <strong>Original author(s):</strong> id Software, Various
 
-<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC
+<strong>Compatible with:</strong> RetroArch PS3, RetroArch 360, RetroArch PC, RetroArch Wii
 
 <strong>RetroConsole Level:</strong> 0
 
