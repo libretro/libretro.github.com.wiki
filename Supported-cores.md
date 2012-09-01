@@ -2,6 +2,12 @@
 
 # Supported game / emu cores
 
+## libretro-super
+
+Helper scripts to build most libretro cores from source.
+
+<strong>Github:</strong> <a href="https://github.com/libretro/libretro-super">https://github.com/libretro/libretro-super</a>
+
 ## bNES
 
 <strong>Libretro port is:</strong> A Nintendo Entertainment System / Nintendo Famicom emulator.
