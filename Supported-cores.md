@@ -28,7 +28,9 @@
 
 <strong>RetroConsole Level:</strong> 3 (Performance/Compatibility), 4 (Accuracy)
 
-<strong>Github:</strong> <a href="https://github.com/libretro/bsnes-libretro">https://github.com/libretro/bsnes-libretro</a>
+<strong>Gitorious (Latest):</strong> <a href="http://gitorious.org/bsnes/bsnes">http://gitorious.org/bsnes/bsnes</a> (libretro branch)</br>
+
+<strong>Github (v085/C++98):</strong> <a href="https://github.com/libretro/bsnes-libretro">https://github.com/libretro/bsnes-libretro</a>
 
 ## Final Burn Alpha
 
