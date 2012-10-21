@@ -92,7 +92,7 @@ Helper scripts to build most libretro cores from source.
 
 <strong>RetroConsole Level:</strong> 1
 
-<strong>Github:</strong> <a href="https://github.com/libretro/genesis-next.git">https://github.com/libretro/genesis-next.git</a>
+<strong>Github:</strong> <a href="https://github.com/libretro/Genesis-Plus-GX.git">https://github.com/libretro/Genesis-Plus-GX</a>
 
 ## iMAME4All
 
