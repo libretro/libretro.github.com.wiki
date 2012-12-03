@@ -12,7 +12,7 @@ A 6-page document has been written targeted at developers who would like to make
 
 This tutorial teaches you how to write fragment/vertex shaders for use with RetroArch. It also goes into 'Game-Aware Shading', a unique RetroArch feature. No real prior knowledge is required of the reader.
 
-<strong>Link:</strong> <a href="http://themaister.no-ip.org/downloads/shader.pdf">Cg/HLSL shader tutorial for RetroArch</a>
+<strong>Link:</strong> <a href="https://github.com/libretro/libretro.github.com/raw/master/documents/libretro-shader.pdf">Cg/HLSL shader tutorial for RetroArch</a>
 
 ## API Reference
 
