@@ -6,7 +6,7 @@
 
 A 6-page document has been written targeted at developers who would like to make their own libretro port.
 
-<strong>Link:</strong> <a href="http://themaister.no-ip.org/downloads/libretro.pdf">Libretro - Implementing the core</a>
+<strong>Link:</strong> <a href="https://github.com/libretro/libretro.github.com/raw/master/documents/libretro.pdf">Libretro - Implementing the core</a>
 
 ## Documentation on writing shaders
 
