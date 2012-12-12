@@ -21,3 +21,9 @@ API reference documentation for now is limited to the header files themselves.
 <strong>Libretro API:</strong> <a href="https://raw.github.com/Themaister/RetroArch/master/libretro.h">https://raw.github.com/Themaister/RetroArch/master/libretro.h</a>
 
 <strong>Shader spec (Cg/HLSL):</strong> <a href="https://github.com/Themaister/Emulator-Shader-Pack/blob/master/Cg/README">https://github.com/Themaister/Emulator-Shader-Pack/blob/master/Cg/README</a>
+
+## Dynamic Rate Control
+
+This article explains in details the audio/video synchronization method used in RetroArch.
+
+<strong>Link:</strong> <a href="https://github.com/libretro/libretro.github.com/raw/master/documents/ratecontrol.pdf">Dynamic Rate Control for Retro Game Emulators</a>
