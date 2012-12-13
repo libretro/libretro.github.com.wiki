@@ -24,6 +24,6 @@ API reference documentation for now is limited to the header files themselves.
 
 ## Dynamic Rate Control
 
-This article explains in details the audio/video synchronization method used in RetroArch.
+This article explains in detail the audio/video synchronization method used in RetroArch.
 
 <strong>Link:</strong> <a href="https://github.com/libretro/libretro.github.com/raw/master/documents/ratecontrol.pdf">Dynamic Rate Control for Retro Game Emulators</a>
