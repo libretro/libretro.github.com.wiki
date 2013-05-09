@@ -8,6 +8,9 @@ A 6-page document has been written targeted at developers who would like to make
 
 <strong>Link:</strong> <a href="https://github.com/libretro/libretro.github.com/raw/master/documents/libretro.pdf">Libretro - Implementing the core</a>
 
+## Using OpenGL in libretro cores
+<strong>Link:</strong> <a href="https://github.com/libretro/libretro.github.com/raw/master/documents/libretro-gl.pdf">Implementing a Hardware Accelerated Libretro Core</a>
+
 ## Documentation on writing shaders
 
 This tutorial teaches you how to write fragment/vertex shaders for use with RetroArch. It also goes into 'Game-Aware Shading', a unique RetroArch feature. No real prior knowledge is required of the reader.
