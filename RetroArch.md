@@ -1,1 +1,0 @@
-RetroArch has relocated to: https://docs.libretro.com/
